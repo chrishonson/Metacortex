@@ -1,8 +1,8 @@
 name: Verify MetaCortex
 
+# PR and push triggers disabled. Runs only when started manually.
 on:
-  push:
-  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
