@@ -163,7 +163,7 @@ Test fakes in `functions/test/support/fakes.ts`:
 | `MCP_ALLOWED_FILTER_STATES` | all four states | Comma-separated branch_state allowlist |
 | `MCP_CLIENT_PROFILES_JSON` | _(empty)_ | JSON array of custom client profiles; browser origins belong in each profile's `allowedOrigins[]` |
 | `SERVICE_NAME` | `metacortex` | Service identifier in responses |
-| `SERVICE_VERSION` | `0.3.0` | Service version in responses |
+| `SERVICE_VERSION` | `0.4.0` | Service version in responses |
 
 Local template: `functions/.env.example` → ignored `functions/.env`. Production uses Secret Manager for credentials; omit those keys entirely from production dotenv. See `docs/DEPLOYMENT.md`.
 
