@@ -83,7 +83,7 @@ if (!token) {
 
 const client = new Client({
   name: "metacortex-smoke-test",
-  version: "0.3.0"
+  version: "0.4.0"
 });
 
 const transport = new StreamableHTTPClientTransport(new URL(url), {
